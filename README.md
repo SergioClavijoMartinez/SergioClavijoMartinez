@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Sergio 👋
 
-<!--
-**SergioClavijoMartinez/SergioClavijoMartinez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a data science student based in Madrid. I'm doing an MSc in Big Data at ICAI and I hold a BSc in Applied Statistics from the Complutense University of Madrid.
 
-Here are some ideas to get you started:
+I like credit risk, forecasting and models that are easy to explain. I always compare a complex model with a simple one, because the simple one often does just as well.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | The question | What came out |
+|---|---|---|
+| [Loan approval](https://github.com/SergioClavijoMartinez/credit-scoring-thesis) | Can we predict if a loan will be approved? | Logistic regression performs practically the same as XGBoost (AUC 0.973 vs 0.974) |
+| [Unemployment in Spain](https://github.com/SergioClavijoMartinez/spain-unemployment-forecast) | How many people will be unemployed next month? | 0.59% error on the official November 2026 figure |
+| [Quant Challenge 1: churn](https://github.com/SergioClavijoMartinez/quant-challenge-1-churn) | Which customers are about to stop buying? | Three variables are enough, and calling everyone loses money |
+| [Quant Challenge 2: credit risk](https://github.com/SergioClavijoMartinez/quant-challenge-2-credit-risk) | Can we trust these risk models? | The best model in the backtest should not be used |
+
+## Tools
+
+Python (pandas, scikit-learn, statsmodels) · R (tidyverse, tidymodels) · SQL · Power BI · Excel · AWS
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/sergio-clavijo-/)
